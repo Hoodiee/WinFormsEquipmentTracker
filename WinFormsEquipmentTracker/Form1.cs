@@ -61,6 +61,7 @@ namespace WinFormsEquipmentTracker
             txt_eq_notes.Text = "";
         }
 
+        // -_- 
         public Form1()
         {
             InitializeComponent();
